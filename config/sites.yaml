@@ -1,0 +1,7 @@
+# interval: seconds between each check
+interval: 20
+
+# sites: llist of endpoints
+sites:
+  - name: Main API
+    url: https://vigiasaude.com.br
